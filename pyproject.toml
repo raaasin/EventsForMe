@@ -1,0 +1,7 @@
+[project]
+name = "eventsforme"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "twikit==2.3.3",
+]
